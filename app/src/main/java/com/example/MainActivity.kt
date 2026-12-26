@@ -31,9 +31,10 @@ import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.remember
+import androidx.compose.runtime.rememberUpdatedState
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
-import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.platform.LocalResources
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
@@ -62,7 +63,7 @@ class MainActivity : ComponentActivity() {
 private fun ScreenProtectorApp(
     viewModel: ProtectorViewModel = viewModel(),
 ) {
-    val context = LocalContext.current
+    val currentResources by rememberUpdatedState(LocalResources.current)
     val currentScreen by viewModel.currentScreen.collectAsStateWithLifecycle()
     val listUiState by viewModel.listUiState.collectAsStateWithLifecycle()
     val selectedProtector by viewModel.selectedProtector.collectAsStateWithLifecycle()
@@ -73,9 +74,9 @@ private fun ScreenProtectorApp(
     LaunchedEffect(Unit) {
         viewModel.messages.collect { message ->
             val text = if (message.formatArg != null) {
-                context.getString(message.textRes, message.formatArg)
+                currentResources.getString(message.textRes, message.formatArg)
             } else {
-                context.getString(message.textRes)
+                currentResources.getString(message.textRes)
             }
             snackbarHostState.showSnackbar(text)
         }
