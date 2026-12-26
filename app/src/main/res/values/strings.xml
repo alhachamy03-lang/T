@@ -1,0 +1,108 @@
+<resources>
+    <string name="app_name">دليل اللواصق</string>
+    <string name="app_subtitle">موسوعة توافق لواصق الشاشات</string>
+
+    <!-- Stats -->
+    <string name="stat_groups">المجموعات</string>
+    <string name="stat_phones">الهواتف</string>
+    <string name="stat_low_stock">نواقص</string>
+
+    <!-- Search & Filters -->
+    <string name="search_placeholder">ابحث باسم الهاتف، كود اللاصق، أو الرف…</string>
+    <string name="clear_search">مسح البحث</string>
+    <string name="filter_all">الكل</string>
+    <string name="filter_low_stock">نواقص المخزون</string>
+
+    <!-- Protector Types -->
+    <string name="type_clear_glass">زجاجي شفاف</string>
+    <string name="type_privacy">برايفسي</string>
+    <string name="type_matte">مطفي</string>
+    <string name="type_hydrogel">هايدروجيل</string>
+    <string name="type_uv_curved">منحني UV</string>
+    <string name="type_ceramic">سيراميك</string>
+
+    <!-- List & Empty State -->
+    <string name="add_protector">إضافة لاصق</string>
+    <string name="add_first_protector">إضافة أول لاصق</string>
+    <string name="empty_title">لا توجد لواصق مسجّلة بعد</string>
+    <string name="empty_subtitle">أضف صورة كل لاصق ومجموعة الهواتف المتوافقة معه لتجد البديل المناسب فوراً عند خدمة الزبائن.</string>
+    <string name="no_results_title">لم يتم العثور على نتائج</string>
+    <string name="no_results_subtitle">جرّب البحث باسم هاتف آخر أو إزالة عوامل التصفية.</string>
+    <string name="reset_filters">عرض كل اللواصق</string>
+    <string name="matched_phone_badge">مطابق للبحث</string>
+    <string name="match_banner_format">✓ %1$s  ←  اللاصق المناسب: %2$s</string>
+    <string name="multi_brand_format">%1$d شركات متوافقة</string>
+    <string name="stock_out">نفد</string>
+    <string name="stock_low">كمية قليلة</string>
+    <string name="stock_count_format">%1$d قطعة</string>
+    <string name="phones_count_format">%1$d هاتف</string>
+    <string name="more_phones_format">+%1$d</string>
+
+    <!-- Detail Screen -->
+    <string name="detail_title">تفاصيل اللاصق</string>
+    <string name="back">رجوع</string>
+    <string name="edit">تعديل</string>
+    <string name="delete">حذف</string>
+    <string name="share">مشاركة القائمة</string>
+    <string name="section_stock">المخزون المتوفر</string>
+    <string name="section_compatible_phones">مجموعة الهواتف المتوافقة</string>
+    <string name="section_notes">ملاحظات إضافية</string>
+    <string name="filter_in_group">تصفية داخل المجموعة…</string>
+    <string name="decrease_stock">إنقاص الكمية</string>
+    <string name="increase_stock">زيادة الكمية</string>
+    <string name="no_photo">لا توجد صورة مرفقة</string>
+    <string name="tap_to_zoom">اضغط للتكبير</string>
+    <string name="close_viewer">إغلاق الصورة</string>
+    <string name="shelf_label">المكان: %1$s</string>
+    <string name="delete_confirm_title">حذف اللاصق؟</string>
+    <string name="delete_confirm_message">سيتم حذف \"%1$s\" وصورته وقائمة الهواتف المرتبطة به نهائياً من الجهاز.</string>
+    <string name="confirm_delete">نعم، احذف</string>
+    <string name="cancel">إلغاء</string>
+
+    <!-- Add / Edit Screen -->
+    <string name="add_screen_title">إضافة لاصق جديد</string>
+    <string name="edit_screen_title">تعديل اللاصق</string>
+    <string name="save">حفظ اللاصق</string>
+    <string name="saving">جارٍ الحفظ…</string>
+    <string name="photo_section">صورة اللاصق أو العلبة</string>
+    <string name="pick_from_gallery">من المعرض</string>
+    <string name="take_photo">تصوير</string>
+    <string name="remove_photo">إزالة الصورة</string>
+    <string name="label_title">اسم / وصف اللاصق</string>
+    <string name="hint_title">مثال: لاصق زجاجي iPhone 13 / 14</string>
+    <string name="label_code">كود اللاصق أو العلبة</string>
+    <string name="hint_code">مثال: G-104</string>
+    <string name="label_shelf">مكان الحفظ / الرف</string>
+    <string name="hint_shelf">مثال: الدرج A - رف 2</string>
+    <string name="label_type">نوع اللاصق</string>
+    <string name="label_stock">الكمية المتوفرة</string>
+    <string name="label_notes">ملاحظات</string>
+    <string name="hint_notes">مثال: حواف سوداء، تغطية كاملة، سهل التركيب</string>
+    <string name="label_phones_input">إضافة الهواتف المتوافقة</string>
+    <string name="hint_phones_input">اكتب موديل الهاتف أو الصق قائمة مفصولة بفواصل</string>
+    <string name="add_phone_action">إضافة</string>
+    <string name="bulk_tip">يمكنك لصق عدة هواتف دفعة واحدة مفصولة بفاصلة أو سطر جديد.</string>
+    <string name="quick_brands">اختيار شركة سريعة</string>
+    <string name="added_phones_count">تمت إضافة %1$d هاتف</string>
+    <string name="remove_phone">إزالة الهاتف</string>
+    <string name="no_phones_added_yet">أضف هاتفاً واحداً على الأقل لهذه المجموعة</string>
+
+    <!-- Validation & Feedback -->
+    <string name="error_title_or_code_required">يرجى إدخال اسم اللاصق أو الكود الخاص به</string>
+    <string name="error_phones_required">يرجى إضافة هاتف متوافق واحد على الأقل</string>
+    <string name="error_photo_save">تعذّر حفظ الصورة، حاول مرة أخرى</string>
+    <string name="error_camera_unavailable">تطبيق الكاميرا غير متاح على هذا الجهاز</string>
+    <string name="error_generic_save">حدث خطأ أثناء حفظ البيانات</string>
+    <string name="msg_saved">تم حفظ اللاصق بنجاح</string>
+    <string name="msg_deleted">تم حذف اللاصق</string>
+    <string name="msg_duplicate_skipped">هذا الهاتف مضاف مسبقاً في المجموعة</string>
+    <string name="msg_bulk_added">تمت إضافة %1$d هاتف للمجموعة</string>
+    <string name="share_chooser_title">مشاركة قائمة الهواتف</string>
+    <string name="select_protector_placeholder">اختر لاصقاً من القائمة لعرض صورته والهواتف المتوافقة معه</string>
+    <string name="sort_label">ترتيب</string>
+    <string name="sort_recent">الأحدث</string>
+    <string name="sort_code">الكود</string>
+    <string name="sort_stock_low">الأقل مخزوناً</string>
+    <string name="sort_most_phones">الأكثر توافقاً</string>
+    <string name="cd_protector_photo">صورة اللاصق</string>
+</resources>

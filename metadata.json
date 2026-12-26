@@ -1,0 +1,8 @@
+{
+  "name": "Remix دليل اللواصق",
+  "description": "تطبيق لإدارة لواصق شاشات الهواتف ومجموعات الأجهزة المتوافقة مع كل لاصق مع صورها.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
